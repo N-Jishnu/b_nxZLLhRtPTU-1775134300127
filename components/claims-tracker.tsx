@@ -642,15 +642,24 @@ export function ClaimsTracker({ initialClaimId }: { initialClaimId?: string } = 
 
       {/* Claim Detail Sheet */}
       <Sheet open={!!selectedClaimId} onOpenChange={(open) => !open && handleSheetClose()}>
-        <SheetContent className="w-full sm:max-w-md p-0 overflow-hidden">
+        <SheetContent 
+          className="w-full sm:max-w-md p-0 overflow-hidden"
+          aria-describedby={undefined}
+        >
           {isLoadingDetail ? (
             <div className="flex h-full items-center justify-center">
+              <SheetHeader className="sr-only">
+                <SheetTitle>Loading claim details</SheetTitle>
+              </SheetHeader>
               <Loader2 className="h-8 w-8 animate-spin text-muted-foreground" />
             </div>
           ) : selectedClaim ? (
             <ClaimDetailContent claim={selectedClaim} onClose={handleSheetClose} />
           ) : (
             <div className="flex h-full items-center justify-center">
+              <SheetHeader className="sr-only">
+                <SheetTitle>Claim not found</SheetTitle>
+              </SheetHeader>
               <p className="text-muted-foreground">Claim not found</p>
             </div>
           )}
