@@ -67,6 +67,7 @@ function SelectContent({
           className,
         )}
         position={position}
+        aria-describedby={undefined}
         {...props}
       >
         <SelectScrollUpButton />
