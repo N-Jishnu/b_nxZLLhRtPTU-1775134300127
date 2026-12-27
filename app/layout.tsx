@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'GigShield - Partner Login',
-  description: 'Secure authentication for GigShield partners',
+  title: 'GigShield - Insurance for Gig Workers',
+  description: 'Weather-triggered insurance coverage and claims tracking for gig workers',
   generator: 'v0.app',
   icons: {
     icon: [
